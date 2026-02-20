@@ -1,0 +1,23 @@
+{
+  "name": "todos",
+  "version": "1.0.0",
+  "main": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsdipakshah/mernStack_Paid.git"
+  },
+  "author": "dipak shah",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/itsdipakshah/mernStack_Paid/issues"
+  },
+  "homepage": "https://github.com/itsdipakshah/mernStack_Paid#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
