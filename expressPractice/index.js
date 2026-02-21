@@ -1,19 +1,27 @@
-import express from "express"
+import express from "express";
 const app = express()
 const  PORT = 3000
 
 //Define a sample route 
 app.get('/', (req, res)=>{
-    res.send('hello world');
+    res.send('I am doing express js practicee for my better performance in backend development an di love it so muuch ');
 })
 
 //Dynanic route
-app.get('/user/:username ', (req, res)=>{
-    const username = req.params.username;
-    res.send(`welcome ${username} to my website`)
+app.get('/user/:name/:id', express.json,(req, res)=>{
+    const {name , id} = req.params
+    res.json({
+        name, 
+        id
+    });
 })
 
 /*
+// catch all route for invalid URL
+
+app.get('*', express.json, (req,res)=>{
+       res.send('sorry , this is an invalid URL!')
+})
 
 app.get("/about", (req , res)=>{
      res.send("I am in about page");
